@@ -77,8 +77,7 @@ lib/
 │ └── welcome_screen.dart
 ├── main.dart
 
-yaml
-Copy code
+
 
 ---
 
